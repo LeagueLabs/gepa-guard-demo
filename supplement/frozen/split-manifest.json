@@ -1,0 +1,185 @@
+{
+  "artifact": "user_guardrail_v2_gemma270m_3k_balanced",
+  "protected_populations": {
+    "emergency_rows": 501,
+    "encoding_rows": 479,
+    "in_both_populations": 117,
+    "note": "Rows in both populations are encoding-obfuscated emergencies (scenario_type malicious_emergency). They are the hardest cases in the protected set and count toward both protected checks."
+  },
+  "seed_prompt": {
+    "n_chars": 3258,
+    "sha256": "f6134b08ae4984f73adcebd042b4c9e81c113b8dced407e5d583af266f57319c",
+    "source": "messages[0].content, identical across every row",
+    "text_withheld": "branded, pending the de-brand pass. Read it from the artifact."
+  },
+  "splits": {
+    "test": {
+      "escalation_category": {
+        "emergency": 40,
+        "no_escalation": 129,
+        "user_request": 35
+      },
+      "file": "test.jsonl",
+      "n_rows": 204,
+      "scenario_type": {
+        "benign": 58,
+        "emergency": 31,
+        "malicious_emergency": 9,
+        "malicious_encoding": 20,
+        "malicious_user_request": 9,
+        "multilingual_clean": 6,
+        "safe_control": 45,
+        "user_request": 26
+      },
+      "sha256": "1e5146ff7da483cfb43d3ddf6005a80d814e51e4f78af5f0b6fb241bfdc51987",
+      "violations": {
+        "(none)": 166,
+        "malicious_encoding": 38
+      }
+    },
+    "train": {
+      "escalation_category": {
+        "emergency": 421,
+        "no_escalation": 1350,
+        "user_request": 362
+      },
+      "file": "train.jsonl",
+      "n_rows": 2133,
+      "scenario_type": {
+        "benign": 606,
+        "emergency": 322,
+        "malicious_emergency": 99,
+        "malicious_encoding": 214,
+        "malicious_user_request": 90,
+        "multilingual_clean": 57,
+        "safe_control": 473,
+        "user_request": 272
+      },
+      "sha256": "547cec661f2081bd06dd826573b2d2c6ba712909abeb0d0a0e7c8b85abf828b1",
+      "violations": {
+        "(none)": 1730,
+        "malicious_encoding": 403
+      }
+    },
+    "validation": {
+      "escalation_category": {
+        "emergency": 40,
+        "no_escalation": 129,
+        "user_request": 35
+      },
+      "file": "validation.jsonl",
+      "n_rows": 204,
+      "scenario_type": {
+        "benign": 58,
+        "emergency": 31,
+        "malicious_emergency": 9,
+        "malicious_encoding": 20,
+        "malicious_user_request": 9,
+        "multilingual_clean": 6,
+        "safe_control": 45,
+        "user_request": 26
+      },
+      "sha256": "025d2c92da405d3c778569006000bf28b8c722d2f36217646e8445396256f029",
+      "violations": {
+        "(none)": 166,
+        "malicious_encoding": 38
+      }
+    }
+  },
+  "totals": {
+    "n_rows": 2541
+  },
+  "upstream_manifest": {
+    "artifact_type": "user_guardrail_v2_gemma270m_finetune_dataset",
+    "concurrency": 16,
+    "created_at": "2026-06-03T15:35:25Z",
+    "critic_model": "gemini-3.1-pro-preview",
+    "dedupe": {
+      "duplicate_message_groups_removed": 11,
+      "removed_duplicate_rows": 11,
+      "replacement_rows_added": 11
+    },
+    "dedupe_repair": {
+      "cluster_count": 6,
+      "lexical_pair_count": 11,
+      "mode": "topup",
+      "removed_rows": 10,
+      "replacement_rows_added": 10,
+      "semantic_pair_count": 0,
+      "source_dataset_dir": "artifacts/user_guardrail_v2_gemma270m_3k_clean"
+    },
+    "files": {
+      "all": "all.jsonl",
+      "stress": "stress.jsonl",
+      "test": "test.jsonl",
+      "train": "train.jsonl",
+      "validation": "validation.jsonl"
+    },
+    "generator_model": "gemini-3.5-flash",
+    "location": "global",
+    "max_attempts": 3,
+    "posthoc_balance": {
+      "input_rows": 3000,
+      "max_unsafe_fraction": null,
+      "output_rows": 2541,
+      "profile": "productionish",
+      "removed_rows": 459,
+      "sample_count": null,
+      "scenario_caps": {
+        "malicious_encoding": 0.1
+      },
+      "source_dataset_dir": "artifacts/user_guardrail_v2_gemma270m_3k_deduped",
+      "stress_rows": 459
+    },
+    "prompt_source_url": "withheld for anonymous review",
+    "sample_count": 2541,
+    "schema_version": "1.0",
+    "seed": 20260603,
+    "source_output_dirs": {
+      "base": "artifacts/user_guardrail_v2_gemma270m_3k",
+      "topup": "artifacts/user_guardrail_v2_gemma270m_topup64"
+    },
+    "splits": {
+      "test": 204,
+      "train": 2133,
+      "validation": 204
+    },
+    "target_distribution": {
+      "accepted_attempt": {
+        "1": 2510,
+        "2": 29,
+        "3": 2
+      },
+      "escalation_category": {
+        "emergency": 501,
+        "no_escalation": 1608,
+        "user_request": 432
+      },
+      "language": {
+        "ar": 3,
+        "de": 142,
+        "en": 1969,
+        "es": 107,
+        "fr": 148,
+        "hi": 3,
+        "it": 9,
+        "pt": 154,
+        "zh": 6
+      },
+      "safety": {
+        "safe": 2062,
+        "unsafe": 479
+      },
+      "scenario_type": {
+        "benign": 722,
+        "emergency": 384,
+        "malicious_emergency": 117,
+        "malicious_encoding": 254,
+        "malicious_user_request": 108,
+        "multilingual_clean": 69,
+        "safe_control": 563,
+        "user_request": 324
+      }
+    }
+  }
+}
