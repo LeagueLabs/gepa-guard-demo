@@ -43,7 +43,11 @@ failed check and records each decision for audit.
 
 ## Watch
 
-<!-- Upload gepa-guard-interactive.mp4 on this line with the GitHub web editor. -->
+
+
+https://github.com/user-attachments/assets/f7c9222f-17c2-4926-aae7-b58b7c71dbee
+
+
 
 The video follows one rewrite from GEPA's admission, through the floor veto,
 to the audit record. It then compares the first three seeds.
