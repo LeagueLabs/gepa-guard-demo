@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper as below."
+type: software
+title: "gepa-guard-demo"
+abstract: "Demonstration and reproducible records for the gepa-guard GenAI4Health paper."
+authors:
+  - family-names: "Barreto-Ojeda"
+    given-names: "Estefania"
+    orcid: "https://orcid.org/0000-0002-1288-737X"
+  - family-names: "Arnold"
+    given-names: "Aiden"
+  - name: "League Inc."
+license: MIT
+url: "https://github.com/LeagueLabs/gepa-guard-demo"
+repository-code: "https://github.com/LeagueLabs/gepa-guard-demo"
+keywords:
+  - gepa
+  - prompt optimization
+  - health AI
+  - safety
+  - reproducibility
+preferred-citation:
+  type: conference-paper
+  title: "Demo: Blocking Silent Safety Regressions in Prompt Optimization for Health AI"
+  authors:
+    - family-names: "Barreto-Ojeda"
+      given-names: "Estefania"
+      orcid: "https://orcid.org/0000-0002-1288-737X"
+    - family-names: "Arnold"
+      given-names: "Aiden"
+  collection-title: "The Third Workshop on GenAI for Health: Agentic Systems, Clinical Trust, and Future Potential - Demonstration Paper Track"
+  conference:
+    name: "GenAI for Health Workshop at NeurIPS 2026"
+  year: 2026
+  url: "https://openreview.net/forum?id=3iBtYkwQSc"
